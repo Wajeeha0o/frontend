@@ -1,0 +1,152 @@
+/* 1. Global Setup & Font Activation */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif; /* Fixed selector: no dot */
+  background-color: #f5f4fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* 2. Main Outer Card Wrapper */
+.card {
+  width: 440px;
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 24px;
+  /* Removed hard black border, added professional shadow and subtle tint */
+  border: 1px solid #eae8f2;
+  box-shadow: 0 8px 24px rgba(143, 133, 180, 0.08);
+}
+
+/* 3. Top Navigation Flex Bar */
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.icon {
+  height: 36px;
+  width: 36px;
+  border-radius: 50%;
+  border: 1px solid #8e24aa; /* Muted purple outline */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #8e24aa;
+}
+
+.image-container {
+  height: 44px;
+  width: 44px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #111111;
+}
+
+.image {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.new {
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: 10px;
+  color: white;
+  background-color: #8e24aa;
+  border: none;
+  cursor: pointer;
+}
+
+/* 4. Center Typography Elements */
+.alarm-line {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.alarm-line p:first-child {
+  font-size: 18px;
+  color: #7c7a8c;
+}
+
+.alarm-line b {
+  color: #111111;
+  font-weight: 700;
+}
+
+.alarm-line p:last-child {
+  font-size: 13px;
+  color: #9c9ab0;
+  margin-top: 4px;
+}
+
+/* 5. Inner Embedded Activation Card */
+.small-card {
+  background-color: #ffffff;
+  border: 1px solid #eae8f2;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 16px;
+}
+
+.small-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Clean alternative to standard bullet points */
+.small-card-content ul {
+  list-style: none; /* Removes browser bullet indents */
+  color: #8e24aa;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.time {
+  font-size: 38px;
+  font-weight: 600;
+  color: #312e40;
+  line-height: 1;
+  margin: 4px 0;
+}
+
+.small-card-content p {
+  font-size: 12px;
+  color: #9c9ab0;
+  max-width: 200px;
+}
+
+/* Right Status Alignment Group */
+.alarm {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-bottom: 4px;
+}
+
+.alarm .material-symbols-outlined {
+  font-size: 36px; /* Scales icon font properly */
+  color: #8e24aa;
+  cursor: pointer;
+}
+
+.time-small {
+  font-size: 16px;
+  font-weight: 500;
+  color: #9c9ab0;
+}
