@@ -1,0 +1,221 @@
+:root{
+    --border: #E5E7EB;
+    --card-bg: #ffffff;
+    --primary: #10A37F;
+    --primary-hover: #ECFDFE;
+    --background-color: #F8F8F8;
+    --tag-lime: #F5F1A7;
+}
+
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    
+}
+.grid-container{
+    display: grid;
+    grid-template-columns: 254px 1fr;
+    grid-template-rows: 78px 1fr;
+
+    grid-template-areas: 
+    "sidebar header"
+    "sidebar main";
+    
+}
+body{
+    background-color: var(--background-color) ;
+}
+
+.logoarea{
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    align-items: center;
+}
+.top-bar{
+    display: flex;
+    align-items: center;
+    gap: 96px;
+    padding: 24px;
+    border-bottom: 1px solid var(--border);
+    background-color: var(--card-bg);
+}
+.top-bar button{
+    border: none;
+    cursor: pointer;
+    font-size: 22px;
+    background-color: var(--card-bg);
+     
+}
+.btn1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    width: 100%;
+    padding: 8px 16px;
+    gap: 8px;
+    border-radius: 999px;
+    background-color: var(--primary);
+    border: none;
+    cursor: pointer;
+
+}
+.sidebar-btn{
+    width: 90%;
+    height: 38px;
+    display: flex;
+    gap: 8px;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 16px;
+    padding-left: 24px;
+    background-color: var(--card-bg);
+    border: none;
+    text-align: left;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.sidebar-btn:hover{
+    background-color: var(--primary-hover);
+}
+.sidebar-btn-active{
+    width: 90%;
+    height: 38px;
+    display: flex;
+    gap: 8px;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 16px;
+    padding-left: 24px;
+    background-color: var(--primary-hover);
+    border: none;
+    text-align: left;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.sidebarbtns-container{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+
+}
+.sidebar-1{
+    display: flex;
+    width: 254px;
+    flex-direction: column;
+    gap: 20px;
+}
+.sidebar-btm-1{
+gap: 8px;
+margin-top: 32px;
+display: flex;
+flex-direction: column;
+ align-items: center;
+justify-content: center;
+}
+.sidebar-btm-2 img{
+    border-radius: 50%;
+    height: 45px;
+    width: 45px;
+}
+.account-text{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.account1{
+    display: flex;
+    flex-direction: row;
+    padding: 24px;
+    gap: 8px;
+    border-top:  1px solid var(--border);
+    align-items: center;
+    justify-content: flex-start;
+}
+.sidebar-btm-part{
+    display: flex;
+    flex-direction: column;
+    width: 254px;
+    gap: 100px;
+}
+.side-bar{
+    width: 254px;
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    height: 100vh;
+    grid-area: sidebar;
+    background-color: var(--card-bg);
+}
+.btn-header{
+    height: 40px;
+    width: 120px;
+    padding: 9px 12px;
+    background-color: #10A37F;
+    border: none;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    height: 78px;
+    grid-area: header;
+    padding-left: 16px;
+    padding-right: 16px;
+    background-color: var(--card-bg);
+    
+}
+.card{
+    box-shadow: 0px 1px 2px 0px rgba(0, 0, 0, 0.3);
+    background-color: var(--card-bg);
+    height: auto;
+    width: 100%;
+    border-radius: 12px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: flex-start;
+    gap:16px;
+    border: 1px solid var(--border);
+    
+
+}
+.card img{
+     width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+
+}
+.card button{
+    width: 114px;
+    height: 29px;
+    border-radius: 999px;
+    background-color: var(--tag-lime);
+    border: none;
+}
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    padding: 24px;
+
+}
+main{
+    grid-area: main;
+}

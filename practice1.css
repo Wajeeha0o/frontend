@@ -1,0 +1,148 @@
+/* ==========================================
+   1. RESET & BASE STYLES
+   ========================================== */
+* {
+    padding: 0;
+    margin: 0;  
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif; /* Cleaner look */
+}
+
+/* ==========================================
+   2. THE GRID LAYOUT SYSTEM
+   ========================================== */
+.grid-container {
+    display: grid;
+    /* Sidebar is 240px wide; main content takes the rest */
+    grid-template-columns: 240px 1fr; 
+    /* Header takes exactly 60px; main content takes the remaining viewport height */
+    grid-template-rows: 60px 1fr;
+    min-height: 100vh;
+    grid-template-areas: 
+        "header header"
+        "sidebar main";
+}
+
+/* Assigning elements to their grid blueprints */
+.logo { grid-area: header; }
+.menu { grid-area: sidebar; }
+.main { grid-area: main; }
+
+
+/* ==========================================
+   3. HEADER COMPONENT
+   ========================================== */
+.logo {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 0 20px;
+    border-bottom: 1px solid #ccc;
+    background-color: #f5f4fa;
+    /* Removed the hardcoded height here so it relies on the grid row height */
+}
+
+.logo ul, .logo span {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* ==========================================
+   4. SIDEBAR COMPONENT
+   ========================================== */
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background-color: #2D0101;
+    padding-top: 20px;
+    align-items: center;
+}
+
+.btn-1 {
+    background-color: #2D0101;
+    color: #ffffff;
+    height: 48px;
+    width: 90%; /* Matches sidebar perfectly */
+    border: none;
+    cursor: pointer;
+    text-align: left;
+    padding-left: 20px;
+    border-radius: 8px;
+}
+
+.btn-1:hover {
+    background-color: #4a0202; /* Nice hover effect */
+}
+
+/* ==========================================
+   5. MAIN CONTENT & CARDS COMPONENT
+   ========================================== */
+.card-container {
+    padding: 30px;
+    
+    /* 1. Switch from flex to grid */
+    display: grid; 
+    
+    /* 2. The magic responsive line */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    
+    /* 3. Spacing between rows and columns */
+    gap: 24px; 
+}
+
+.card {
+    border: 1px solid #2D0101;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f5f4fa;
+    
+    /* 4. CRITICAL: Remove 'width' or 'max-width' constraints! 
+          Let the grid handle the width now. */
+    width: 100%; 
+    
+    display: flex;
+    flex-direction: column;
+}
+
+
+.img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin-top: 16px;
+}
+
+/* Buttons and text elements inside the card */
+.card h2, .card p, .card .btn {
+    margin-top: 12px;
+}
+
+.btn {
+    height: 35px;
+    width: 100px;
+    border-radius: 5px;
+    border: none;
+    background-color: #8e24aa;
+    color: #fff;
+    cursor: pointer;
+    margin-top: auto; /* Pushes button to bottom if text heights vary */
+}
+@media (max-width:56em) {
+    .grid-container{
+    grid-template-areas: 
+    "header "
+    "main";
+     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+.menu {
+        display: none;
+    }
+    
+
+}
